@@ -351,7 +351,7 @@ optax==0.1.7
 optree==0.13.1
 opt_einsum==3.4.0
 orbax-checkpoint==0.1.6
-orjson==3.11.9
+orjson==3.13.0
 ormsgpack==1.9.1
 outcome==1.3.0.post0
 packageurl-python==0.17.5
