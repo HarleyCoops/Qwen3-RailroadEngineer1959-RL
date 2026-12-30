@@ -410,7 +410,7 @@ psutil==7.0.0
 psycopg2-binary==2.9.10
 puremagic==1.28
 pure_eval==0.2.3
-pyarrow==25.0.1
+pyarrow==26.0.1
 pyasn1==0.6.5
 pyasn1_modules==0.4.1
 pyautogen==0.3.1
